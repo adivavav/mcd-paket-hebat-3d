@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mekdi 3D — Paket HeBat Interactive Food Showcase
 
-## Getting Started
+![Poster Promosi Paket HeBat 3D](./public/images/poster-promosi-paket-hebat-3d.png)
 
-First, run the development server:
+Interactive 3D food showcase web application built with **Next.js 16**, **React 19**, **Tailwind CSS 4**, **GSAP + ScrollTrigger**, **Lenis**, **Zustand**, and **Three.js**.
+
+> **Catatan:** Proyek ini adalah **proyek dummy / portofolio interaktif** yang bersifat mandiri (self-contained) tanpa tautan keluar ke situs resmi pihak ketiga dan tanpa transaksi pembayaran nyata.
+
+## Fitur Utama
+
+- **Kitchen Ticket Rail Navbar**: Navigasi bergaya rel struk dapur dengan keranjang cepat mengapung (`Keranjang Cepat`) dan aksi `Batalkan` (Undo).
+- **Hero Combos Showcase**: 4 paket unggulan (*Paket HeBat Beef Burger Deluxe*, *PaNas 1*, *Big Mac®*, *McNuggets®*) dengan tipografi latar reflektif.
+- **7-Layer 3D Scroll Burger Assembly**: Perakitan 7 lapisan burger secara bertahap mengikuti scroll lengkap dengan penghitung kalori real-time (`0 → 648,0 kkal`) dan rincian nutrisi.
+- **3D Turning Magazine Menu**: Katalog menu bergaya majalah cetak 3D yang bisa dibalik dengan stempel `DITAMBAHKAN ×N`.
+- **6-Card Bento / Mobile Carousel**: Rekomendasi menu responsif (grid Bento di desktop, carousel horizontal di mobile).
+- **Interactive Paper-Tear Promo**: Kupon promo dengan animasi sobekan kertas GSAP 2 tahap.
+- **2-Step Interactive Checkout & Sealed Kraft Parcel**: Pilihan *McDelivery* atau *Drive-Thru* (15 outlet), simulasi metode pembayaran (QRIS, VA, Kartu, COD), dan kemasan kraft tersegel otomatis.
+- **3D Promotional Poster (`/poster`)**: Panggung WebGL Three.js 16:9 dengan lembaran website melengkung kurva-S.
+
+## Menjalankan Secara Lokal
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka `http://localhost:3000` di browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy ke GitHub Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Proyek ini sudah dikonfigurasi untuk **Next.js Static Export** melalui GitHub Actions (`.github/workflows/deploy.yml`). Setiap push ke branch `main` atau `master` akan otomatis membangun dan men-deploy situs statis ke GitHub Pages.
